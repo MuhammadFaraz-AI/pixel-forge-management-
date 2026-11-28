@@ -15,15 +15,13 @@
         body {
             font-family: 'Inter', sans-serif;
             background:
-                radial-gradient(circle at 10% 10%, rgba(99,102,241,0.10), transparent 40%),
-                radial-gradient(circle at 90% 20%, rgba(236,72,153,0.09), transparent 40%),
-                radial-gradient(circle at 20% 90%, rgba(16,185,129,0.08), transparent 40%),
-                radial-gradient(circle at 85% 85%, rgba(59,130,246,0.09), transparent 45%),
-                #f5f6fb;
+                radial-gradient(circle at 12% 8%, rgba(201,162,76,0.10), transparent 42%),
+                radial-gradient(circle at 92% 90%, rgba(201,162,76,0.07), transparent 45%),
+                #f7f6f3;
         }
         ::-webkit-scrollbar { height: 8px; width: 8px; }
         ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
-        ::-webkit-scrollbar-thumb:hover { background: #818cf8; }
+        ::-webkit-scrollbar-thumb:hover { background: #b08a33; }
 
         /* ---------- Decorative animated background blobs ---------- */
         .bg-blob {
@@ -32,12 +30,11 @@
             filter: blur(70px);
             z-index: 0;
             pointer-events: none;
-            opacity: 0.55;
+            opacity: 0.18;
             animation: blobFloat 16s ease-in-out infinite;
         }
-        .bg-blob.b1 { width: 420px; height: 420px; top: -120px; left: -120px; background: radial-gradient(circle, #818cf8, #c4b5fd); }
-        .bg-blob.b2 { width: 380px; height: 380px; bottom: -140px; right: -100px; background: radial-gradient(circle, #f0abfc, #fbcfe8); animation-delay: -5s; animation-duration: 20s; }
-        .bg-blob.b3 { width: 320px; height: 320px; top: 40%; right: 10%; background: radial-gradient(circle, #6ee7b7, #a7f3d0); animation-delay: -9s; animation-duration: 18s; }
+        .bg-blob.b1 { width: 420px; height: 420px; top: -140px; left: -140px; background: radial-gradient(circle, #d8b974, #c9a24c); }
+        .bg-blob.b2 { width: 380px; height: 380px; bottom: -160px; right: -120px; background: radial-gradient(circle, #44403a, #1c1917); animation-delay: -5s; animation-duration: 20s; }
 
         @keyframes blobFloat {
             0%, 100% { transform: translate(0, 0) scale(1); }
@@ -65,21 +62,21 @@
         }
         .glass-card:hover {
             transform: translateY(-4px);
-            box-shadow: 0 16px 40px -12px rgba(79, 70, 229, 0.25), inset 0 1px 0 rgba(255,255,255,0.7);
-            border-color: rgba(129, 140, 248, 0.5);
+            box-shadow: 0 16px 40px -12px rgba(11, 11, 11, 0.18), inset 0 1px 0 rgba(255,255,255,0.7);
+            border-color: rgba(201, 162, 76, 0.45);
         }
 
         /* ---------- Tabs ---------- */
         .tab-btn { position: relative; transition: color 0.25s ease, transform 0.2s ease; }
         .tab-btn:hover { transform: translateY(-1px); }
-        .tab-btn.active { color: #4f46e5; }
+        .tab-btn.active { color: #171717; }
         .tab-btn.active::after {
             content: '';
             position: absolute;
             left: 10%; right: 10%; bottom: -1px;
             height: 2.5px;
             border-radius: 4px;
-            background: linear-gradient(90deg, #6366f1, #ec4899);
+            background: #b08a33;
         }
 
         /* ---------- Entrance animations ---------- */
@@ -105,13 +102,13 @@
         .idea-text { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
         .idea-text.expanded { -webkit-line-clamp: unset; }
         .icon-badge { transition: transform 0.3s ease; }
-        .glass-card:hover .icon-badge { transform: scale(1.12) rotate(-4deg); }
+        .glass-card:hover .icon-badge { transform: scale(1.08); }
         .client-card img { transition: transform 0.4s ease; }
         .client-card:hover img { transform: scale(1.05); }
         .stat-pulse { animation: softPulse 2.6s ease-in-out infinite; }
         @keyframes softPulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(16,185,129,0.35); }
-            50% { box-shadow: 0 0 0 6px rgba(16,185,129,0); }
+            0%, 100% { box-shadow: 0 0 0 0 rgba(201,162,76,0.45); }
+            50% { box-shadow: 0 0 0 6px rgba(201,162,76,0); }
         }
 
         /* ---------- Charts (dataviz) ---------- */
@@ -177,8 +174,8 @@
         <div class="max-w-md w-full pop-in">
             <div class="glass-strong rounded-2xl p-8">
                 <div class="text-center mb-8">
-                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-indigo-600 via-fuchsia-500 to-violet-500 flex items-center justify-center mx-auto mb-4 shadow-lg shadow-indigo-300/50 overflow-hidden p-1 icon-badge">
-                        <img src="logo.png" alt="Logo" class="w-full h-full object-contain" onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'w-full h-full flex items-center justify-center text-white font-bold text-3xl\'>P</div>';">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-neutral-900 to-neutral-700 flex items-center justify-center mx-auto mb-4 shadow-lg shadow-black/20 overflow-hidden p-1 icon-badge">
+                        <img src="logo.jpg" alt="Logo" class="w-full h-full object-contain" onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'w-full h-full flex items-center justify-center text-white font-bold text-3xl\'>P</div>';">
                     </div>
                     <h2 class="text-2xl font-bold text-slate-900 tracking-tight">Pixel Forge Studio</h2>
                     <p class="text-xs text-slate-500 mt-1">Studio Management System</p>
@@ -193,7 +190,7 @@
                     <div>
                         <label class="block text-xs font-medium text-slate-500 mb-1">Username</label>
                         <div class="relative">
-                            <input type="text" id="login-username" required placeholder="Enter username" class="w-full bg-slate-50 border border-slate-300 rounded-xl pl-10 pr-4 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition">
+                            <input type="text" id="login-username" required placeholder="Enter username" class="w-full bg-slate-50 border border-slate-300 rounded-xl pl-10 pr-4 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100 transition">
                             <i class="fa-solid fa-user absolute left-3.5 top-3.5 text-slate-400 text-xs"></i>
                         </div>
                     </div>
@@ -201,7 +198,7 @@
                     <div>
                         <label class="block text-xs font-medium text-slate-500 mb-1">Password</label>
                         <div class="relative">
-                            <input type="password" id="login-password" required placeholder="Enter password" class="w-full bg-slate-50 border border-slate-300 rounded-xl pl-10 pr-10 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition">
+                            <input type="password" id="login-password" required placeholder="Enter password" class="w-full bg-slate-50 border border-slate-300 rounded-xl pl-10 pr-10 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100 transition">
                             <i class="fa-solid fa-lock absolute left-3.5 top-3.5 text-slate-400 text-xs"></i>
                             <button type="button" onclick="togglePasswordVisibility()" class="absolute right-3.5 top-3 text-slate-400 hover:text-slate-600">
                                 <i class="fa-solid fa-eye text-xs" id="pwd-eye-icon"></i>
@@ -209,7 +206,7 @@
                         </div>
                     </div>
 
-                    <button type="submit" id="login-btn" class="btn-animated w-full bg-gradient-to-r from-indigo-600 via-fuchsia-500 to-violet-600 hover:from-indigo-500 hover:via-fuchsia-400 hover:to-violet-500 text-white font-semibold py-2.5 rounded-xl text-sm shadow-lg shadow-indigo-300/50 flex justify-center items-center gap-2 mt-6">
+                    <button type="submit" id="login-btn" class="btn-animated w-full bg-gradient-to-r from-neutral-900 to-neutral-700 hover:from-neutral-800 hover:to-neutral-600 text-white font-semibold py-2.5 rounded-xl text-sm shadow-lg shadow-black/20 flex justify-center items-center gap-2 mt-6">
                         <i class="fa-solid fa-shield-halved"></i> Secure Authenticate
                     </button>
                 </form>
@@ -227,8 +224,8 @@
         <header class="glass sticky top-0 z-30 no-print !border-x-0 !border-t-0 rounded-none">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-col md:flex-row justify-between items-center gap-3">
                 <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-fuchsia-500 to-violet-500 flex items-center justify-center shadow-md shadow-indigo-300/50 overflow-hidden p-1 icon-badge">
-                        <img src="logo.png" alt="Logo" class="w-full h-full object-contain" onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'w-full h-full flex items-center justify-center text-white font-bold text-xl\'>P</div>';">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-700 flex items-center justify-center shadow-md shadow-black/20 overflow-hidden p-1 icon-badge">
+                        <img src="logo.jpg" alt="Logo" class="w-full h-full object-contain" onerror="this.onerror=null; this.parentElement.innerHTML='<div class=\'w-full h-full flex items-center justify-center text-white font-bold text-xl\'>P</div>';">
                     </div>
                     <div>
                         <h1 class="text-lg font-bold tracking-tight text-slate-900 leading-tight">Pixel Forge Studio</h1>
@@ -240,15 +237,15 @@
                     <div class="glass px-3 py-1.5 rounded-lg flex items-center gap-2 text-xs">
                         <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shadow-sm shadow-emerald-400"></span>
                         <span class="text-slate-500">1 USD =</span>
-                        <input type="number" step="0.1" id="exchange-rate-input" onchange="updateCustomRate(this.value)" value="278.50" class="w-20 bg-white/70 border border-slate-300 rounded px-1.5 py-0.5 text-emerald-600 font-semibold focus:outline-none focus:border-indigo-500 text-right">
+                        <input type="number" step="0.1" id="exchange-rate-input" onchange="updateCustomRate(this.value)" value="278.50" class="w-20 bg-white/70 border border-slate-300 rounded px-1.5 py-0.5 text-emerald-600 font-semibold focus:outline-none focus:border-neutral-800 text-right">
                         <span class="text-slate-500">PKR</span>
-                        <button onclick="fetchExchangeRate()" class="text-slate-400 hover:text-indigo-600 hover:rotate-180 transition-transform duration-500 ml-1" title="Fetch Live Rate">
+                        <button onclick="fetchExchangeRate()" class="text-slate-400 hover:text-neutral-900 hover:rotate-180 transition-transform duration-500 ml-1" title="Fetch Live Rate">
                             <i class="fa-solid fa-arrows-rotate" id="refresh-icon"></i>
                         </button>
                     </div>
 
                     <div class="glass p-1 rounded-lg flex text-xs">
-                        <button id="btn-usd" onclick="setCurrency('USD')" class="btn-animated px-3 py-1 rounded font-medium bg-gradient-to-r from-indigo-600 to-fuchsia-500 text-white">USD ($)</button>
+                        <button id="btn-usd" onclick="setCurrency('USD')" class="btn-animated px-3 py-1 rounded font-medium bg-neutral-900 text-white">USD ($)</button>
                         <button id="btn-pkr" onclick="setCurrency('PKR')" class="btn-animated px-3 py-1 rounded font-medium text-slate-500 hover:text-slate-900">PKR (Rs)</button>
                     </div>
 
@@ -261,11 +258,11 @@
             <!-- TAB BAR -->
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 overflow-x-auto">
                 <div class="flex gap-1 text-sm font-medium">
-                    <button class="tab-btn active px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-indigo-600 transition whitespace-nowrap" data-tab="dashboard" onclick="switchTab('dashboard')"><i class="fa-solid fa-gauge-high mr-1.5"></i>Dashboard</button>
-                    <button class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-indigo-600 transition whitespace-nowrap" data-tab="clients" onclick="switchTab('clients')"><i class="fa-solid fa-address-card mr-1.5"></i>Clients</button>
-                    <button class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-indigo-600 transition whitespace-nowrap" data-tab="projects" onclick="switchTab('projects')"><i class="fa-solid fa-diagram-project mr-1.5"></i>Projects</button>
-                    <button class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-indigo-600 transition whitespace-nowrap" data-tab="expenses" onclick="switchTab('expenses')"><i class="fa-solid fa-receipt mr-1.5"></i>Expenses</button>
-                    <button class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-indigo-600 transition whitespace-nowrap" data-tab="reports" onclick="switchTab('reports')"><i class="fa-solid fa-file-pdf mr-1.5"></i>Reports</button>
+                    <button class="tab-btn active px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-neutral-900 transition whitespace-nowrap" data-tab="dashboard" onclick="switchTab('dashboard')"><i class="fa-solid fa-gauge-high mr-1.5"></i>Dashboard</button>
+                    <button class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-neutral-900 transition whitespace-nowrap" data-tab="clients" onclick="switchTab('clients')"><i class="fa-solid fa-address-card mr-1.5"></i>Clients</button>
+                    <button class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-neutral-900 transition whitespace-nowrap" data-tab="projects" onclick="switchTab('projects')"><i class="fa-solid fa-diagram-project mr-1.5"></i>Projects</button>
+                    <button class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-neutral-900 transition whitespace-nowrap" data-tab="expenses" onclick="switchTab('expenses')"><i class="fa-solid fa-receipt mr-1.5"></i>Expenses</button>
+                    <button class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-500 hover:text-neutral-900 transition whitespace-nowrap" data-tab="reports" onclick="switchTab('reports')"><i class="fa-solid fa-file-pdf mr-1.5"></i>Reports</button>
                 </div>
             </div>
         </header>
@@ -285,56 +282,56 @@
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
                     <div class="glass glass-card fade-in-up p-4 rounded-xl" style="animation-delay:0.02s">
                         <div class="flex items-center justify-between mb-2">
-                            <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-indigo-500 to-violet-500 flex items-center justify-center text-white icon-badge shadow-md shadow-indigo-300/40"><i class="fa-solid fa-address-card text-sm"></i></div>
+                            <div class="w-9 h-9 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge shadow-md shadow-black/20"><i class="fa-solid fa-address-card text-sm"></i></div>
                         </div>
                         <div class="text-slate-500 text-xs mb-1">Total Clients</div>
                         <div class="text-xl font-bold text-slate-900" id="stat-total-clients">0</div>
                     </div>
                     <div class="glass glass-card fade-in-up p-4 rounded-xl" style="animation-delay:0.06s">
                         <div class="flex items-center justify-between mb-2">
-                            <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-sky-500 to-cyan-400 flex items-center justify-center text-white icon-badge shadow-md shadow-sky-300/40"><i class="fa-solid fa-diagram-project text-sm"></i></div>
+                            <div class="w-9 h-9 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge shadow-md shadow-black/20"><i class="fa-solid fa-diagram-project text-sm"></i></div>
                         </div>
                         <div class="text-slate-500 text-xs mb-1">Total Projects</div>
                         <div class="text-xl font-bold text-slate-900" id="stat-total-projects">0</div>
                     </div>
                     <div class="glass glass-card fade-in-up p-4 rounded-xl" style="animation-delay:0.10s">
                         <div class="flex items-center justify-between mb-2">
-                            <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-slate-600 to-slate-400 flex items-center justify-center text-white icon-badge shadow-md shadow-slate-300/50"><i class="fa-solid fa-sack-dollar text-sm"></i></div>
+                            <div class="w-9 h-9 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge shadow-md shadow-black/20"><i class="fa-solid fa-sack-dollar text-sm"></i></div>
                         </div>
                         <div class="text-slate-500 text-xs mb-1">Total Project Value</div>
                         <div class="text-xl font-bold text-slate-900" id="stat-total-agreed">$0</div>
                     </div>
                     <div class="glass glass-card fade-in-up p-4 rounded-xl" style="animation-delay:0.14s">
                         <div class="flex items-center justify-between mb-2">
-                            <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-blue-600 to-blue-400 flex items-center justify-center text-white icon-badge shadow-md shadow-blue-300/40"><i class="fa-solid fa-wallet text-sm"></i></div>
+                            <div class="w-9 h-9 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge shadow-md shadow-black/20"><i class="fa-solid fa-wallet text-sm"></i></div>
                         </div>
                         <div class="text-slate-500 text-xs mb-1">Gross Received</div>
                         <div class="text-xl font-bold text-blue-600" id="stat-gross-received">$0</div>
                     </div>
-                    <div class="glass glass-card fade-in-up p-4 rounded-xl ring-1 ring-indigo-200/60" style="animation-delay:0.18s; background: linear-gradient(135deg, rgba(238,242,255,0.75), rgba(255,255,255,0.65));">
+                    <div class="glass glass-card fade-in-up p-4 rounded-xl ring-1 ring-amber-200/70" style="animation-delay:0.18s; background: linear-gradient(135deg, rgba(250,244,230,0.8), rgba(255,255,255,0.65));">
                         <div class="flex items-center justify-between mb-2">
-                            <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center text-white icon-badge shadow-md shadow-emerald-300/40 stat-pulse"><i class="fa-solid fa-coins text-sm"></i></div>
+                            <div class="w-9 h-9 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge shadow-md shadow-black/20 stat-pulse"><i class="fa-solid fa-coins text-sm"></i></div>
                         </div>
-                        <div class="text-indigo-600 text-xs mb-1">Actual Net Received (After 20%)</div>
+                        <div class="text-neutral-500 text-xs mb-1">Actual Net Received (After 20%)</div>
                         <div class="text-xl font-bold text-emerald-600" id="stat-net-received">$0</div>
                     </div>
                     <div class="glass glass-card fade-in-up p-4 rounded-xl" style="animation-delay:0.22s">
                         <div class="flex items-center justify-between mb-2">
-                            <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-amber-500 to-orange-400 flex items-center justify-center text-white icon-badge shadow-md shadow-amber-300/40"><i class="fa-solid fa-hourglass-half text-sm"></i></div>
+                            <div class="w-9 h-9 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge shadow-md shadow-black/20"><i class="fa-solid fa-hourglass-half text-sm"></i></div>
                         </div>
                         <div class="text-slate-500 text-xs mb-1">Pending Receivables</div>
                         <div class="text-xl font-bold text-amber-600" id="stat-pending">$0</div>
                     </div>
                     <div class="glass glass-card fade-in-up p-4 rounded-xl" style="animation-delay:0.26s">
                         <div class="flex items-center justify-between mb-2">
-                            <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-rose-500 to-pink-400 flex items-center justify-center text-white icon-badge shadow-md shadow-rose-300/40"><i class="fa-solid fa-receipt text-sm"></i></div>
+                            <div class="w-9 h-9 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge shadow-md shadow-black/20"><i class="fa-solid fa-receipt text-sm"></i></div>
                         </div>
                         <div class="text-slate-500 text-xs mb-1">Company Expenses</div>
                         <div class="text-xl font-bold text-rose-600" id="stat-expenses">$0</div>
                     </div>
                     <div class="glass glass-card fade-in-up p-4 rounded-xl" style="animation-delay:0.30s">
                         <div class="flex items-center justify-between mb-2">
-                            <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-emerald-500 to-green-400 flex items-center justify-center text-white icon-badge shadow-md shadow-emerald-300/40"><i class="fa-solid fa-circle-check text-sm"></i></div>
+                            <div class="w-9 h-9 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge shadow-md shadow-black/20"><i class="fa-solid fa-circle-check text-sm"></i></div>
                         </div>
                         <div class="text-slate-500 text-xs mb-1">Fully Paid Clients</div>
                         <div class="text-xl font-bold text-slate-900" id="stat-paid-clients">0</div>
@@ -343,7 +340,7 @@
 
                 <div class="glass glass-card fade-in-up p-5 rounded-xl" style="animation-delay:0.34s">
                     <h3 class="text-sm font-semibold text-slate-900 mb-2 flex items-center gap-2">
-                        <span class="w-7 h-7 rounded-lg bg-gradient-to-tr from-indigo-500 to-fuchsia-500 flex items-center justify-center text-white icon-badge"><i class="fa-solid fa-calculator text-xs"></i></span> Executive Summary
+                        <span class="w-7 h-7 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge"><i class="fa-solid fa-calculator text-xs"></i></span> Executive Summary
                     </h3>
                     <div class="grid sm:grid-cols-3 gap-4 mt-4 text-sm">
                         <div class="flex justify-between sm:flex-col sm:gap-1 border-b sm:border-b-0 border-slate-200/70 pb-2 sm:pb-0">
@@ -356,7 +353,7 @@
                         </div>
                         <div class="flex justify-between sm:flex-col sm:gap-1">
                             <span class="text-slate-500">Estimated Net Studio Profit:</span>
-                            <span class="text-2xl font-extrabold font-mono bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent" id="summary-final-profit">$0.00</span>
+                            <span class="text-2xl font-extrabold font-mono text-emerald-700" id="summary-final-profit">$0.00</span>
                         </div>
                     </div>
                 </div>
@@ -365,7 +362,7 @@
                 <div class="viz-root grid grid-cols-1 lg:grid-cols-3 gap-5 mt-5">
                     <div class="glass glass-card fade-in-up p-5 rounded-xl lg:col-span-2" style="animation-delay:0.38s">
                         <h3 class="text-sm font-semibold text-slate-900 mb-1 flex items-center gap-2">
-                            <span class="w-7 h-7 rounded-lg bg-gradient-to-tr from-sky-500 to-indigo-500 flex items-center justify-center text-white icon-badge"><i class="fa-solid fa-chart-column text-xs"></i></span> Revenue vs Expenses — Last 6 Months
+                            <span class="w-7 h-7 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge"><i class="fa-solid fa-chart-column text-xs"></i></span> Revenue vs Expenses (Last 6 Months)
                         </h3>
                         <p class="text-[11px] text-slate-400 mb-2">Net studio revenue (after the 20% cut) compared with recorded expenses, by month.</p>
                         <div id="chart-trend"></div>
@@ -373,7 +370,7 @@
 
                     <div class="glass glass-card fade-in-up p-5 rounded-xl" style="animation-delay:0.42s">
                         <h3 class="text-sm font-semibold text-slate-900 mb-1 flex items-center gap-2">
-                            <span class="w-7 h-7 rounded-lg bg-gradient-to-tr from-violet-500 to-fuchsia-500 flex items-center justify-center text-white icon-badge"><i class="fa-solid fa-address-card text-xs"></i></span> Client Pipeline
+                            <span class="w-7 h-7 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge"><i class="fa-solid fa-address-card text-xs"></i></span> Client Pipeline
                         </h3>
                         <p class="text-[11px] text-slate-400 mb-2">Clients grouped by current status.</p>
                         <div id="chart-pipeline"></div>
@@ -381,7 +378,7 @@
 
                     <div class="glass glass-card fade-in-up p-5 rounded-xl lg:col-span-3" style="animation-delay:0.46s">
                         <h3 class="text-sm font-semibold text-slate-900 mb-1 flex items-center gap-2">
-                            <span class="w-7 h-7 rounded-lg bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center text-white icon-badge"><i class="fa-solid fa-sack-dollar text-xs"></i></span> Project Payment Status
+                            <span class="w-7 h-7 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge"><i class="fa-solid fa-sack-dollar text-xs"></i></span> Project Payment Status
                         </h3>
                         <p class="text-[11px] text-slate-400 mb-2">Every project, by whether it's paid in full, partially paid, or still unpaid.</p>
                         <div id="chart-payment"></div>
@@ -396,7 +393,7 @@
                         <h2 class="text-lg font-bold text-slate-900">Client Directory</h2>
                         <p class="text-xs text-slate-500">Every client conversation, idea and reference kept in one card.</p>
                     </div>
-                    <button onclick="toggleClientForm()" id="client-form-toggle-btn" class="btn-animated bg-gradient-to-r from-indigo-600 to-fuchsia-500 hover:from-indigo-500 hover:to-fuchsia-400 text-white font-medium px-4 py-2 rounded-lg text-sm shadow-lg shadow-indigo-300/40 flex items-center gap-2 no-print">
+                    <button onclick="toggleClientForm()" id="client-form-toggle-btn" class="btn-animated bg-gradient-to-r from-neutral-900 to-neutral-700 hover:from-neutral-800 hover:to-neutral-600 text-white font-medium px-4 py-2 rounded-lg text-sm shadow-lg shadow-black/20 flex items-center gap-2 no-print">
                         <i class="fa-solid fa-plus"></i> Add Client
                     </button>
                 </div>
@@ -404,25 +401,25 @@
                 <!-- ADD/EDIT CLIENT FORM -->
                 <div id="client-form-card" class="hidden glass-strong pop-in p-5 rounded-xl mb-6 no-print">
                     <h3 class="text-sm font-semibold text-slate-900 mb-4 flex items-center gap-2" id="client-form-title">
-                        <i class="fa-solid fa-address-card text-indigo-500"></i> Add New Client
+                        <i class="fa-solid fa-address-card text-amber-600"></i> Add New Client
                     </h3>
                     <form id="client-form" onsubmit="handleClientSubmit(event)" class="grid md:grid-cols-2 gap-4">
                         <input type="hidden" id="c-edit-id" value="">
                         <div>
                             <label class="text-xs text-slate-500">Client Name</label>
-                            <input type="text" id="c-name" required placeholder="e.g. John Carter" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100">
+                            <input type="text" id="c-name" required placeholder="e.g. John Carter" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                         </div>
                         <div>
                             <label class="text-xs text-slate-500">Country</label>
-                            <input type="text" id="c-country" placeholder="e.g. United States" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100">
+                            <input type="text" id="c-country" placeholder="e.g. United States" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                         </div>
                         <div>
                             <label class="text-xs text-slate-500">Estimated Budget ($ USD)</label>
-                            <input type="number" step="0.01" id="c-budget" placeholder="500" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100">
+                            <input type="number" step="0.01" id="c-budget" placeholder="500" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                         </div>
                         <div>
                             <label class="text-xs text-slate-500">Status</label>
-                            <select id="c-status" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100">
+                            <select id="c-status" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                                 <option value="Lead">New Lead</option>
                                 <option value="Negotiating">In Discussion</option>
                                 <option value="Active">Active Project</option>
@@ -432,15 +429,15 @@
                         </div>
                         <div class="md:col-span-2">
                             <label class="text-xs text-slate-500">Reference Image (moodboard / sample)</label>
-                            <input type="file" id="c-refimage" accept="image/*" onchange="handleRefImagePreview(event)" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-indigo-500 file:mr-3 file:py-1 file:px-3 file:rounded-md file:border-0 file:bg-indigo-50 file:text-indigo-600 file:text-xs">
+                            <input type="file" id="c-refimage" accept="image/*" onchange="handleRefImagePreview(event)" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-neutral-800 file:mr-3 file:py-1 file:px-3 file:rounded-md file:border-0 file:bg-neutral-100 file:text-neutral-700 file:text-xs">
                             <img id="c-refimage-preview" class="hidden mt-2 h-24 rounded-lg border border-slate-200 object-cover">
                         </div>
                         <div class="md:col-span-2">
                             <label class="text-xs text-slate-500">Idea Box / Conversation Notes</label>
-                            <textarea id="c-idea" rows="3" placeholder="What the client shared, project idea, references discussed, requirements..." class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100"></textarea>
+                            <textarea id="c-idea" rows="3" placeholder="What the client shared, project idea, references discussed, requirements..." class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100"></textarea>
                         </div>
                         <div class="md:col-span-2 flex gap-2">
-                            <button type="submit" id="client-submit-btn" class="btn-animated flex-1 sm:flex-none bg-gradient-to-r from-indigo-600 to-fuchsia-500 hover:from-indigo-500 hover:to-fuchsia-400 text-white font-medium px-6 py-2 rounded-lg text-sm shadow-lg shadow-indigo-300/40">Save Client</button>
+                            <button type="submit" id="client-submit-btn" class="btn-animated flex-1 sm:flex-none bg-gradient-to-r from-neutral-900 to-neutral-700 hover:from-neutral-800 hover:to-neutral-600 text-white font-medium px-6 py-2 rounded-lg text-sm shadow-lg shadow-black/20">Save Client</button>
                             <button type="button" onclick="resetClientForm(); toggleClientForm(true);" class="btn-animated bg-slate-100/80 hover:bg-slate-200 text-slate-600 px-4 py-2 rounded-lg text-sm">Cancel</button>
                         </div>
                     </form>
@@ -449,10 +446,10 @@
                 <!-- CLIENT SEARCH -->
                 <div class="glass p-3 rounded-xl mb-6 flex flex-wrap gap-3 items-center no-print">
                     <div class="relative flex-1 min-w-[200px]">
-                        <input type="text" id="client-search" oninput="renderClients()" placeholder="Search client name or country..." class="w-full bg-slate-50 border border-slate-300 rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none focus:border-indigo-500">
+                        <input type="text" id="client-search" oninput="renderClients()" placeholder="Search client name or country..." class="w-full bg-slate-50 border border-slate-300 rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none focus:border-neutral-800">
                         <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-2 text-slate-400 text-xs"></i>
                     </div>
-                    <select id="client-status-filter" onchange="renderClients()" class="bg-slate-50 border border-slate-300 rounded-lg px-3 py-1.5 text-xs focus:outline-none focus:border-indigo-500">
+                    <select id="client-status-filter" onchange="renderClients()" class="bg-slate-50 border border-slate-300 rounded-lg px-3 py-1.5 text-xs focus:outline-none focus:border-neutral-800">
                         <option value="">All Statuses</option>
                         <option value="Lead">New Lead</option>
                         <option value="Negotiating">In Discussion</option>
@@ -475,7 +472,7 @@
                 <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
                     <div class="glass glass-card fade-in-up p-5 rounded-xl lg:col-span-2">
                         <h3 class="text-sm font-semibold text-slate-900 mb-4 flex items-center gap-2" id="form-title">
-                            <span class="w-7 h-7 rounded-lg bg-gradient-to-tr from-indigo-500 to-sky-400 flex items-center justify-center text-white icon-badge"><i class="fa-solid fa-folder-plus text-xs"></i></span> Add New Project
+                            <span class="w-7 h-7 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge"><i class="fa-solid fa-folder-plus text-xs"></i></span> Add New Project
                         </h3>
                         <form id="project-form" onsubmit="handleProjectSubmit(event)" class="space-y-3">
                             <input type="hidden" id="p-edit-id" value="">
@@ -483,12 +480,12 @@
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                 <div>
                                     <label class="text-xs text-slate-500">Project Title</label>
-                                    <input type="text" id="p-name" required placeholder="e.g. Logo & Branding" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100">
+                                    <input type="text" id="p-name" required placeholder="e.g. Logo & Branding" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                                 </div>
                                 <div>
                                     <label class="text-xs text-slate-500">Link to Client (optional)</label>
-                                    <select id="p-client" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100">
-                                        <option value="">— No Client Linked —</option>
+                                    <select id="p-client" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
+                                        <option value="">No Client Linked</option>
                                     </select>
                                 </div>
                             </div>
@@ -496,31 +493,20 @@
                             <div class="grid grid-cols-3 gap-3">
                                 <div>
                                     <label class="text-xs text-slate-500">Date</label>
-                                    <input type="date" id="p-date" required class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-2 py-2 text-xs focus:outline-none focus:border-indigo-500">
+                                    <input type="date" id="p-date" required class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-2 py-2 text-xs focus:outline-none focus:border-neutral-800">
                                 </div>
                                 <div>
                                     <label class="text-xs text-slate-500">Total Agreed ($)</label>
-                                    <input type="number" step="0.01" id="p-agreed" required placeholder="500" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100">
+                                    <input type="number" step="0.01" id="p-agreed" required placeholder="500" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                                 </div>
                                 <div>
                                     <label class="text-xs text-slate-500">Received ($)</label>
-                                    <input type="number" step="0.01" id="p-received" required placeholder="200" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100">
-                                </div>
-                            </div>
-
-                            <div class="bg-slate-50 p-3 rounded-lg border border-slate-200 text-xs text-slate-500 space-y-1">
-                                <div class="flex justify-between">
-                                    <span>Auto 20% Platform/Tax Cut:</span>
-                                    <span id="preview-tax" class="text-rose-600 font-mono">-$0.00</span>
-                                </div>
-                                <div class="flex justify-between font-semibold text-slate-700">
-                                    <span>Actual Net to Studio:</span>
-                                    <span id="preview-net" class="text-emerald-600 font-mono">$0.00</span>
+                                    <input type="number" step="0.01" id="p-received" required placeholder="200" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                                 </div>
                             </div>
 
                             <div class="flex gap-2">
-                                <button type="submit" id="submit-btn" class="btn-animated flex-1 sm:flex-none bg-gradient-to-r from-indigo-600 to-sky-500 hover:from-indigo-500 hover:to-sky-400 text-white font-medium px-6 py-2 rounded-lg text-sm shadow-lg shadow-indigo-300/40">
+                                <button type="submit" id="submit-btn" class="btn-animated flex-1 sm:flex-none bg-gradient-to-r from-neutral-900 to-neutral-700 hover:from-neutral-800 hover:to-neutral-600 text-white font-medium px-6 py-2 rounded-lg text-sm shadow-lg shadow-black/20">
                                     Save Project
                                 </button>
                                 <button type="button" id="cancel-btn" onclick="resetProjectForm()" class="hidden btn-animated bg-slate-100/80 hover:bg-slate-200 text-slate-600 px-4 py-2 rounded-lg text-sm">
@@ -532,7 +518,7 @@
 
                     <div class="glass glass-card fade-in-up p-5 rounded-xl flex flex-col justify-center" style="animation-delay:0.08s">
                         <h3 class="text-sm font-semibold text-slate-900 mb-2 flex items-center gap-2">
-                            <span class="w-7 h-7 rounded-lg bg-gradient-to-tr from-fuchsia-500 to-indigo-500 flex items-center justify-center text-white icon-badge"><i class="fa-solid fa-chart-pie text-xs"></i></span> Payment Status
+                            <span class="w-7 h-7 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge"><i class="fa-solid fa-chart-pie text-xs"></i></span> Payment Status
                         </h3>
                         <p class="text-xs text-slate-500">Each project auto-deducts a 20% cut from the amount received, giving you the true net amount the studio keeps. The "Remaining" column shows what's still owed by the client.</p>
                     </div>
@@ -542,7 +528,7 @@
                 <div class="glass p-4 rounded-xl mb-6 flex flex-col md:flex-row justify-between items-center gap-4 no-print">
                     <div class="flex flex-wrap items-center gap-3 text-xs w-full md:w-auto">
                         <div class="relative flex-1 sm:w-64">
-                            <input type="text" id="search-query" oninput="renderAll()" placeholder="Search Project ID (e.g. PFS-101) or Title..." class="w-full bg-slate-50 border border-slate-300 rounded-lg pl-8 pr-3 py-1.5 text-slate-700 focus:outline-none focus:border-indigo-500 text-xs">
+                            <input type="text" id="search-query" oninput="renderAll()" placeholder="Search Project ID (e.g. PFS-101) or Title..." class="w-full bg-slate-50 border border-slate-300 rounded-lg pl-8 pr-3 py-1.5 text-slate-700 focus:outline-none focus:border-neutral-800 text-xs">
                             <i class="fa-solid fa-magnifying-glass absolute left-2.5 top-2 text-slate-400"></i>
                         </div>
                         <span class="text-slate-300 font-medium hidden sm:inline">|</span>
@@ -595,32 +581,32 @@
             <div id="tab-expenses" class="tab-panel hidden">
                 <div class="glass glass-card fade-in-up p-5 rounded-xl mb-6">
                     <h3 class="text-sm font-semibold text-slate-900 mb-4 flex items-center gap-2" id="exp-form-title">
-                        <span class="w-7 h-7 rounded-lg bg-gradient-to-tr from-rose-500 to-pink-400 flex items-center justify-center text-white icon-badge"><i class="fa-solid fa-circle-minus text-xs"></i></span> Record Company Expense
+                        <span class="w-7 h-7 rounded-lg bg-neutral-900 flex items-center justify-center text-amber-400 icon-badge"><i class="fa-solid fa-circle-minus text-xs"></i></span> Record Company Expense
                     </h3>
                     <form id="expense-form" onsubmit="handleExpenseSubmit(event)" class="grid md:grid-cols-2 gap-4">
                         <input type="hidden" id="e-edit-id" value="">
                         <div>
                             <label class="text-xs text-slate-500">Expense Description</label>
-                            <input type="text" id="e-title" required placeholder="e.g. Adobe Subscription" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-rose-500 focus:ring-2 focus:ring-rose-100">
+                            <input type="text" id="e-title" required placeholder="e.g. Adobe Subscription" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                         </div>
                         <div>
                             <label class="text-xs text-slate-500">Date</label>
-                            <input type="date" id="e-date" required class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-2 py-2 text-xs focus:outline-none focus:border-rose-500">
+                            <input type="date" id="e-date" required class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-2 py-2 text-xs focus:outline-none focus:border-neutral-800">
                         </div>
                         <div>
                             <label class="text-xs text-slate-500">Amount</label>
-                            <input type="number" step="0.01" id="e-amount" required placeholder="50" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-rose-500 focus:ring-2 focus:ring-rose-100">
+                            <input type="number" step="0.01" id="e-amount" required placeholder="50" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                         </div>
                         <div>
                             <label class="text-xs text-slate-500">Currency</label>
-                            <select id="e-currency" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-rose-500 focus:ring-2 focus:ring-rose-100">
+                            <select id="e-currency" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                                 <option value="USD">USD ($)</option>
                                 <option value="PKR">PKR (Rs)</option>
                             </select>
                         </div>
                         <div class="md:col-span-2">
                             <label class="text-xs text-slate-500">Category</label>
-                            <select id="e-category" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-rose-500 focus:ring-2 focus:ring-rose-100">
+                            <select id="e-category" class="w-full mt-1 bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-neutral-800 focus:ring-2 focus:ring-amber-100">
                                 <option value="Software">Software & Tools</option>
                                 <option value="Salaries">Team / Payouts</option>
                                 <option value="Marketing">Ads & Marketing</option>
@@ -629,7 +615,7 @@
                             </select>
                         </div>
                         <div class="md:col-span-2 flex gap-2">
-                            <button type="submit" id="exp-submit-btn" class="btn-animated flex-1 sm:flex-none bg-gradient-to-r from-rose-600 to-pink-500 hover:from-rose-500 hover:to-pink-400 text-white font-medium px-6 py-2 rounded-lg text-sm shadow-lg shadow-rose-300/40">
+                            <button type="submit" id="exp-submit-btn" class="btn-animated flex-1 sm:flex-none bg-gradient-to-r from-neutral-900 to-neutral-700 hover:from-neutral-800 hover:to-neutral-600 text-white font-medium px-6 py-2 rounded-lg text-sm shadow-lg shadow-black/20">
                                 Add Expense Entry
                             </button>
                             <button type="button" id="exp-cancel-btn" onclick="resetExpenseForm()" class="hidden btn-animated bg-slate-100/80 hover:bg-slate-200 text-slate-600 px-4 py-2 rounded-lg text-sm">
@@ -672,13 +658,13 @@
                     <h3 class="text-sm font-semibold text-slate-900 mb-1">Printable Reports</h3>
                     <p class="text-xs text-slate-500 mb-5">Generate a clean, print-ready PDF for projects, expenses or the client directory. Filters applied in each tab's search bar will be reflected here.</p>
                     <div class="flex flex-wrap gap-3">
-                        <button onclick="printProjectReport()" class="btn-animated bg-gradient-to-r from-indigo-600 to-sky-500 hover:from-indigo-500 hover:to-sky-400 text-white px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center gap-2 shadow-lg shadow-indigo-300/40">
+                        <button onclick="printProjectReport()" class="btn-animated bg-gradient-to-r from-neutral-900 to-neutral-700 hover:from-neutral-800 hover:to-neutral-600 text-white px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center gap-2 shadow-lg shadow-black/20">
                             <i class="fa-solid fa-file-pdf"></i> Project Summary Report
                         </button>
-                        <button onclick="printExpenseReport()" class="btn-animated bg-gradient-to-r from-rose-600 to-pink-500 hover:from-rose-500 hover:to-pink-400 text-white px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center gap-2 shadow-lg shadow-rose-300/40">
+                        <button onclick="printExpenseReport()" class="btn-animated bg-gradient-to-r from-neutral-900 to-neutral-700 hover:from-neutral-800 hover:to-neutral-600 text-white px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center gap-2 shadow-lg shadow-black/20">
                             <i class="fa-solid fa-file-pdf"></i> Expense Summary Report
                         </button>
-                        <button onclick="printClientReport()" class="btn-animated bg-gradient-to-r from-slate-800 to-slate-600 hover:from-slate-700 hover:to-slate-500 text-white px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center gap-2 shadow-lg shadow-slate-400/40">
+                        <button onclick="printClientReport()" class="btn-animated bg-gradient-to-r from-neutral-900 to-neutral-700 hover:from-neutral-800 hover:to-neutral-600 text-white px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center gap-2 shadow-lg shadow-black/20">
                             <i class="fa-solid fa-file-pdf"></i> Client Directory Report
                         </button>
                     </div>
@@ -837,12 +823,6 @@
 
             fetchExchangeRate();
 
-            document.getElementById('p-received').addEventListener('input', function(e) {
-                const val = parseFloat(e.target.value) || 0;
-                document.getElementById('preview-tax').innerText = '-$' + (val * 0.20).toFixed(2);
-                document.getElementById('preview-net').innerText = '$' + (val * 0.80).toFixed(2);
-            });
-
             switchTab('dashboard');
             renderAll();
             renderClients();
@@ -902,8 +882,8 @@
 
         function setCurrency(curr) {
             currentCurrency = curr;
-            document.getElementById('btn-usd').className = curr === 'USD' ? "btn-animated px-3 py-1 rounded font-medium bg-gradient-to-r from-indigo-600 to-fuchsia-500 text-white" : "btn-animated px-3 py-1 rounded font-medium text-slate-500 hover:text-slate-900";
-            document.getElementById('btn-pkr').className = curr === 'PKR' ? "btn-animated px-3 py-1 rounded font-medium bg-gradient-to-r from-indigo-600 to-fuchsia-500 text-white" : "btn-animated px-3 py-1 rounded font-medium text-slate-500 hover:text-slate-900";
+            document.getElementById('btn-usd').className = curr === 'USD' ? "btn-animated px-3 py-1 rounded font-medium bg-neutral-900 text-white" : "btn-animated px-3 py-1 rounded font-medium text-slate-500 hover:text-slate-900";
+            document.getElementById('btn-pkr').className = curr === 'PKR' ? "btn-animated px-3 py-1 rounded font-medium bg-neutral-900 text-white" : "btn-animated px-3 py-1 rounded font-medium text-slate-500 hover:text-slate-900";
             renderAll();
             renderClients();
         }
@@ -1044,7 +1024,7 @@
                 if (pendingRefImage) { img.src = pendingRefImage; img.classList.remove('hidden'); }
                 else { img.classList.add('hidden'); }
 
-                document.getElementById('client-form-title').innerHTML = `<i class="fa-solid fa-pen-to-square text-indigo-500"></i> Edit Client (${escapeHtml(c.name)})`;
+                document.getElementById('client-form-title').innerHTML = `<i class="fa-solid fa-pen-to-square text-amber-600"></i> Edit Client (${escapeHtml(c.name)})`;
                 document.getElementById('client-submit-btn').innerText = 'Update Client';
                 toggleClientForm(false);
                 document.getElementById('client-form-card').classList.remove('hidden');
@@ -1055,7 +1035,7 @@
         function resetClientForm() {
             document.getElementById('client-form').reset();
             document.getElementById('c-edit-id').value = '';
-            document.getElementById('client-form-title').innerHTML = `<i class="fa-solid fa-address-card text-indigo-500"></i> Add New Client`;
+            document.getElementById('client-form-title').innerHTML = `<i class="fa-solid fa-address-card text-amber-600"></i> Add New Client`;
             document.getElementById('client-submit-btn').innerText = 'Save Client';
             document.getElementById('c-refimage-preview').classList.add('hidden');
             pendingRefImage = '';
@@ -1073,7 +1053,7 @@
             const map = {
                 'Lead': 'bg-slate-100 text-slate-600',
                 'Negotiating': 'bg-amber-50 text-amber-600',
-                'Active': 'bg-indigo-50 text-indigo-600',
+                'Active': 'bg-neutral-100 text-neutral-700',
                 'Completed': 'bg-emerald-50 text-emerald-600',
                 'OnHold': 'bg-rose-50 text-rose-500'
             };
@@ -1158,10 +1138,10 @@
                         <div class="mb-3">
                             <div class="text-[11px] font-semibold text-slate-400 uppercase mb-1"><i class="fa-regular fa-lightbulb mr-1"></i>Idea Box</div>
                             <p class="idea-text text-xs text-slate-600 leading-relaxed">${escapeHtml(c.idea) || 'No notes recorded yet.'}</p>
-                            ${c.idea && c.idea.length > 120 ? `<button onclick="toggleIdea(this)" class="text-indigo-600 text-[11px] font-semibold mt-1 no-print">Read more</button>` : ''}
+                            ${c.idea && c.idea.length > 120 ? `<button onclick="toggleIdea(this)" class="text-neutral-700 text-[11px] font-semibold mt-1 underline no-print">Read more</button>` : ''}
                         </div>
                         <div class="flex gap-2 pt-3 border-t border-slate-100 no-print">
-                            <button onclick="editClient(${c.id})" class="btn-animated flex-1 text-xs bg-slate-50/80 hover:bg-indigo-50 text-slate-600 hover:text-indigo-600 py-1.5 rounded-lg"><i class="fa-solid fa-pen mr-1"></i>Edit</button>
+                            <button onclick="editClient(${c.id})" class="btn-animated flex-1 text-xs bg-slate-50/80 hover:bg-neutral-100 text-slate-600 hover:text-neutral-900 py-1.5 rounded-lg"><i class="fa-solid fa-pen mr-1"></i>Edit</button>
                             <button onclick="deleteClient(${c.id})" class="btn-animated flex-1 text-xs bg-slate-50/80 hover:bg-rose-50 text-slate-600 hover:text-rose-500 py-1.5 rounded-lg"><i class="fa-solid fa-trash mr-1"></i>Delete</button>
                         </div>
                     </div>
@@ -1176,7 +1156,7 @@
         function populateClientDropdown() {
             const sel = document.getElementById('p-client');
             const current = sel.value;
-            sel.innerHTML = '<option value="">— No Client Linked —</option>';
+            sel.innerHTML = '<option value="">No Client Linked</option>';
             clients.forEach(c => {
                 sel.innerHTML += `<option value="${c.id}">${escapeHtml(c.name)}</option>`;
             });
@@ -1216,10 +1196,7 @@
                 document.getElementById('p-agreed').value = p.agreedUSD;
                 document.getElementById('p-received').value = p.receivedUSD;
 
-                document.getElementById('preview-tax').innerText = '-$' + (p.receivedUSD * 0.20).toFixed(2);
-                document.getElementById('preview-net').innerText = '$' + (p.receivedUSD * 0.80).toFixed(2);
-
-                document.getElementById('form-title').innerHTML = `<i class="fa-solid fa-pen-to-square text-indigo-500"></i> Edit Project (${p.projNo || 'PFS-X'})`;
+                document.getElementById('form-title').innerHTML = `<i class="fa-solid fa-pen-to-square text-amber-600"></i> Edit Project (${p.projNo || 'PFS-X'})`;
                 document.getElementById('submit-btn').innerText = `Update Project`;
                 document.getElementById('cancel-btn').classList.remove('hidden');
 
@@ -1231,9 +1208,7 @@
             document.getElementById('project-form').reset();
             document.getElementById('p-edit-id').value = '';
             document.getElementById('p-date').value = todayStr;
-            document.getElementById('preview-tax').innerText = '-$0.00';
-            document.getElementById('preview-net').innerText = '$0.00';
-            document.getElementById('form-title').innerHTML = `<i class="fa-solid fa-folder-plus text-indigo-500"></i> Add New Project`;
+            document.getElementById('form-title').innerHTML = `<i class="fa-solid fa-folder-plus text-amber-600"></i> Add New Project`;
             document.getElementById('submit-btn').innerText = `Save Project`;
             document.getElementById('cancel-btn').classList.add('hidden');
         }
@@ -1373,10 +1348,10 @@
 
                 projBody.innerHTML += `
                     <tr class="hover:bg-slate-50">
-                        <td class="p-3.5 font-mono text-indigo-600 font-semibold">${displayProjNo}</td>
+                        <td class="p-3.5 font-mono text-neutral-800 font-semibold">${displayProjNo}</td>
                         <td class="p-3.5 text-slate-400 font-mono text-[11px]">${p.date || 'N/A'}</td>
                         <td class="p-3.5 font-medium text-slate-900">${escapeHtml(p.name)}</td>
-                        <td class="p-3.5 text-slate-500">${client ? escapeHtml(client.name) : '—'}</td>
+                        <td class="p-3.5 text-slate-500">${client ? escapeHtml(client.name) : 'Unassigned'}</td>
                         <td class="p-3.5 font-mono">${formatVal(p.agreedUSD)}</td>
                         <td class="p-3.5 font-mono text-blue-600">${formatVal(p.receivedUSD)}</td>
                         <td class="p-3.5 font-mono text-rose-500">-${formatVal(tax20)}</td>
@@ -1384,7 +1359,7 @@
                         <td class="p-3.5 font-mono text-amber-600 font-semibold">${formatVal(remaining)}</td>
                         <td class="p-3.5">${projectStatusBadge(p.agreedUSD, p.receivedUSD)}</td>
                         <td class="p-3.5 no-print flex gap-2">
-                            <button onclick="editProject(${p.id})" class="text-slate-400 hover:text-indigo-600 transition" title="Edit">
+                            <button onclick="editProject(${p.id})" class="text-slate-400 hover:text-neutral-900 transition" title="Edit">
                                 <i class="fa-solid fa-pen"></i>
                             </button>
                             <button onclick="deleteProject(${p.id})" class="text-slate-400 hover:text-rose-500 transition" title="Delete">
@@ -1399,7 +1374,7 @@
             const projBtnsContainer = document.getElementById('proj-page-btns');
             projBtnsContainer.innerHTML = '';
             for (let i = 1; i <= projTotalPages; i++) {
-                const activeClass = i === currentProjPage ? "bg-indigo-600 text-white" : "bg-slate-50 text-slate-500 hover:text-slate-900 border border-slate-200";
+                const activeClass = i === currentProjPage ? "bg-neutral-900 text-white" : "bg-slate-50 text-slate-500 hover:text-slate-900 border border-slate-200";
                 projBtnsContainer.innerHTML += `<button onclick="changeProjPage(${i})" class="px-2.5 py-1 rounded text-xs font-semibold ${activeClass}">${i}</button>`;
             }
 
@@ -1423,7 +1398,7 @@
                         <td class="p-3.5 font-mono">${e.currency === 'USD' ? '$' : 'Rs '}${e.amount.toFixed(2)}</td>
                         <td class="p-3.5 font-mono text-rose-500 font-semibold">${formatVal(amountInUSD)}</td>
                         <td class="p-3.5 no-print flex gap-2">
-                            <button onclick="editExpense(${e.id})" class="text-slate-400 hover:text-indigo-600 transition" title="Edit">
+                            <button onclick="editExpense(${e.id})" class="text-slate-400 hover:text-neutral-900 transition" title="Edit">
                                 <i class="fa-solid fa-pen"></i>
                             </button>
                             <button onclick="deleteExpense(${e.id})" class="text-slate-400 hover:text-rose-500 transition" title="Delete">
@@ -1438,7 +1413,7 @@
             const expBtnsContainer = document.getElementById('exp-page-btns');
             expBtnsContainer.innerHTML = '';
             for (let i = 1; i <= expTotalPages; i++) {
-                const activeClass = i === currentExpPage ? "bg-rose-600 text-white" : "bg-slate-50 text-slate-500 hover:text-slate-900 border border-slate-200";
+                const activeClass = i === currentExpPage ? "bg-neutral-900 text-white" : "bg-slate-50 text-slate-500 hover:text-slate-900 border border-slate-200";
                 expBtnsContainer.innerHTML += `<button onclick="changeExpPage(${i})" class="px-2.5 py-1 rounded text-xs font-semibold ${activeClass}">${i}</button>`;
             }
 
@@ -1455,7 +1430,7 @@
             const netProfitUSD = totalNetReceived - totalExpensesUSD;
             const profitElem = document.getElementById('summary-final-profit');
             profitElem.innerText = formatVal(netProfitUSD);
-            profitElem.className = netProfitUSD >= 0 ? "text-2xl font-extrabold font-mono bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent" : "text-2xl font-extrabold font-mono bg-gradient-to-r from-rose-600 to-orange-500 bg-clip-text text-transparent";
+            profitElem.className = netProfitUSD >= 0 ? "text-2xl font-extrabold font-mono text-emerald-700" : "text-2xl font-extrabold font-mono text-rose-700";
 
             populateClientDropdown();
             renderTrendChart();
